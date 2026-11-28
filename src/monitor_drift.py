@@ -74,7 +74,7 @@ def main(last_n: int = 200, z_threshold: float = 2.5) -> None:
         Défaut : 200.
     z_threshold : float, optionnel
         Seuil à partir duquel on considère qu'il y a drift sur une feature.
-        Défaut : 2.5.
+        Défaut : 3.
     """
     # Vérification de l'existence des fichiers nécessaires
     if not TRAIN_STATS_PATH.exists():
