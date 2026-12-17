@@ -95,6 +95,15 @@ uvicorn src.api:app --reload
 
 **Remarque :** une réponse `404 Not Found` sur `/` est normale si aucune route d'accueil n'est définie.
 
+## Pipeline CI/CD avec GitHub Actions
+
+Le projet intègre un workflow automatisé composé de trois jobs :
+
+- **CI** : installation des dépendances et validation du code Python.
+- **ML Validation** : exécution du pipeline DVC, entraînement du modèle et vérification du seuil F1.
+- **CD** : simulation du déploiement des artefacts validés dans l'environnement staging.
+
+Le workflow respecte la stratégie GitFlow et applique un Quality Gate avec un seuil F1 de 0.70.
 ## Concepts clés
 
 | Concept | Rôle |
